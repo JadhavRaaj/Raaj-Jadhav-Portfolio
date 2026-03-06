@@ -1,0 +1,148 @@
+{
+  "hero": {
+    "title": "TRAINING_DATA",
+    "heading": "More than just a stochastic parrot.",
+    "subheading": "I am an AI & Data Science Engineer focused on building scalable, interpretable machine learning models. Unlike the \"black box\" approach, I believe in transparent AI that solves real-world problems.",
+    "description": "My background fuses rigorous statistical mathematics with modern software engineering practices. Whether it’s wrangling terabytes of unstructured data or deploying LLMs to production edge cases, I optimize for both accuracy and latency.",
+    "location": "Based in Cloud / Remote",
+    "status": "Available for hire",
+    "code_profile": {
+      "intelligence": "Artificial & Organic",
+      "coffee_intake": "float('inf')",
+      "focus": ["Deep Learning", "Big Data"],
+      "passion": true
+    }
+  },
+"skills": {
+    "title": "CAPABILITIES_MATRIX",
+    "categories": [
+      {
+        "id": "ml",
+        "name": "Machine Learning",
+        "tech": ["TensorFlow / Transformers", "LLM Fine-tuning (Unsloth QLoRA)", "OpenCV & HuggingFace", "PyTorch / Scikit-Learn"]
+      },
+      {
+        "id": "data",
+        "name": "Data Engineering",
+        "tech": ["SQL (SQLite) / NoSQL", "FastAPI / REST APIs", "Data Synthesis & Augmentation", "ETL Pipelines"]
+      },
+      {
+        "id": "viz",
+        "name": "Visualization",
+        "tech": ["Tableau / PowerBI", "Matplotlib / Seaborn", "D3.js", "Plotly"]
+      },
+      {
+        "id": "devops",
+        "name": "DevOps & Cloud",
+        "tech": ["Vercel / Render Deployment", "AI Security Middleware", "CI/CD (GitHub Actions)", "Linux Administration"]
+      },
+      {
+        "id": "genai",
+        "name": "Generative AI",
+        "tech": ["LLM Fine-tuning", "LangChain", "RAG Pipelines", "Synthetic Data Generation"]
+      }
+    ],
+    "syntax_proficiency": [
+      "Python", "React,js", "C++", "JavaScript", "Svelte", 
+      "Node.js","TypeScript", "Bash", "Julia"
+    ]
+  },
+"experience": {
+    "title": "RUNTIME_HISTORY",
+    "jobs": [
+      {
+        "id": 1,
+        "role": "Senior Data Scientist",
+        "company": "Nexus AI Corp",
+        "period": "2021 - Present",
+        "description": "Lead a team of 5 engineers developing predictive maintenance models for IoT devices. Reduced machine downtime by 40% using LSTM networks. Implemented MLOps pipeline using Kubeflow.",
+        "color": "text-cyber-cyan",
+        "border": "border-cyber-cyan",
+        "technical_log": [
+          "> INITIALIZING: Leadership_Module",
+          "> LOADING MODEL: LSTM_Network (IoT)",
+          "> METRIC: Downtime_Reduction = 40%",
+          "> DEPLOYING: KubeFlow_Pipeline",
+          "> STATUS: ACTIVE // THREAD_RUNNING"
+        ]
+      },
+      {
+        "id": 2,
+        "role": "Machine Learning Engineer",
+        "company": "DataFlow Systems",
+        "period": "2018 - 2021",
+        "description": "Developed NLP chatbots for customer service automation (BERT models). Optimized data ingestion pipelines processing 2TB daily using Apache Spark.",
+        "color": "text-cyber-purple",
+        "border": "border-cyber-purple",
+        "technical_log": [
+          "> CONNECTING: Apache_Spark_Cluster",
+          "> PROCESSING: 2TB_Daily_Ingestion",
+          "> LOADING WEIGHTS: BERT_Transformer",
+          "> OPTIMIZATION: Latency < 50ms",
+          "> STATUS: COMPLETED"
+        ]
+      },
+      {
+        "id": 3,
+        "role": "Data Analyst",
+        "company": "FinTech Startups",
+        "period": "2016 - 2018",
+        "description": "Performed exploratory data analysis (EDA) to identify market trends. Created dynamic dashboards in Tableau for C-suite stakeholders.",
+        "color": "text-cyber-text",
+        "border": "border-white/20",
+        "technical_log": [
+          "> EXECUTING: SQL_Query (Complex Joins)",
+          "> VISUALIZING: Tableau_Dashboard_v2",
+          "> ANALYSIS: Market_Trend_Detected",
+          "> REPORT: C-Suite_Delivered",
+          "> STATUS: ARCHIVED"
+        ]
+      }
+    ]
+  },
+"projects": {
+    "title": "OUTPUT_STREAM",
+    "github_url": "https://github.com/JadhavRaaj", 
+    "items": [
+      {
+        "id": 1,
+        "title": "HoneyPrompt",
+        "description": "AI Intrusion Detection System used to protect LLMs or chatbots from Prompt Injectioning.",
+        "tech": ["Python","FastAPI","React.js","D3.js"],
+        "color": "cyan",
+        "link": "https://github.com/JadhavRaaj/HoneyPrompt",
+        "image": "project-vision.jpg"
+      },
+      {
+        "id": 2,
+        "title": "Umeed",
+        "description": "Early dyslexia Detection using Multi-Model Architecture. It uses 7 tests to identify the early symptoms of Dyslexia & uses Random Forest Alg for Prediction.",
+        "tech": ["FastAPI","React.js","LLM Fine-tuning (Unsloth QLoRA)","Linux Administration"],
+        "color": "purple",
+        "link": "#",
+        "image": "project-crypto.jpg"
+      },
+      {
+        "id": 3,
+        "title": "Snapsort",
+        "description": "AI enabled Photo sharing App, which detects faces in the photo and sends only those photos to you in which you are present.",
+        "tech": ["React Native", "FaceAPI.js","SupaBase"],
+        "color": "green",
+        "link": "#",
+        "image": "project-health.jpg"
+      }
+    ]
+  },
+  "contact": {
+    "title": "Ready to Optimize?",
+    "description": "Let's collaborate on the next generation of intelligent systems.",
+    "cta": "INITIATE_PROTOCOL (CONTACT)",
+    "email": "your.email@example.com",
+    "socials": {
+      "linkedin": "https://linkedin.com/in/yourprofile",
+      "github": "https://github.com/yourusername",
+      "twitter": "https://twitter.com/yourhandle",
+      "kaggle": "https://kaggle.com/yourprofile"
+    }
+  }
+}
